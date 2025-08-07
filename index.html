@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Test Amazon</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        html {
+            margin: 0;
+            font-family: 'Times New Roman', Times, serif;
+            box-sizing: border-box;
+            background-color: black;
+        }
+
+        .navbar {
+            height: 60px;
+            background-color: #0f1111;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+        }
+
+        .nav-logo {
+            height: 50px;
+            width: 100px;
+        }
+
+        .logo {
+            height: 50px;
+            width: 100%;
+            background-image: url("amazonLogo.jpg");
+            background-size: cover;
+        }
+
+        .border {
+            border: 2px solid transparent;
+        }
+
+        .border:hover {
+            border: 2px solid white;
+        }
+
+        .add-first {
+            color: #CCCCCC;
+            font-size: 0.8rem;
+            margin-left: 15px;
+        }
+
+        .add-second {
+            color: white;
+            font-size: 0.9rem;
+            margin-left: 3px;
+        }
+
+        .add-icon {
+            display: flex;
+            align-items: center;
+        }
+
+        /*BOX 3 */
+        .nav-search {
+            display: flex;
+            justify-content: space-evenly;
+            width: 650px;
+            height: 40px;
+            border-radius: 4px;
+        }
+
+        .nav-search:hover {
+            border: 2px solid rgb(255, 175, 0);
+        }
+
+        .search-bar {
+            background-color: #f3f3f3;
+            text-align: center;
+            width: 50px;
+            border-top-left-radius: 5px;
+            border-bottom-left-radius: 5px;
+            border: none;
+        }
+
+        .search-input {
+            width: 100%;
+            font-size: 1.2rem;
+            border: none;
+        }
+
+        .search-icon {
+            width: 45px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: rgb(255, 175, 0);
+            border-top-right-radius: 5px;
+            border-bottom-right-radius: 5px;
+            color: #0f1111;
+        }
+
+        /*BOX 4*/
+        .add-country {
+            display: flex;
+            color: white;
+        }
+
+        /*BOX 5 */
+        .sign-in {
+            font-size: 0.75rem;
+        }
+
+        .account {
+            font-size: 0.95rem;
+        }
+
+        /*BOX 5 */
+        .return {
+            font-size: 0.75rem;
+        }
+
+        .orders {
+            font-size: 0.95rem;
+        }
+
+        /*BOX 5 */
+        .nav-cart i {
+            font-size: 25px;
+        }
+
+        .nav-cart {
+            font-size: 0.95rem;
+            font-weight: 700;
+        }
+
+        /*      PANEL       */
+        .panel {
+            height: 40px;
+            background-color: #222f3d;
+            display: flex;
+            color: white;
+            align-items: center;
+            justify-content: space-evenly;
+        }
+
+        .panel-options p {
+            display: inline;
+            margin-left: 15px;
+        }
+
+        .panel-options {
+            width: 90%;
+        }
+
+        /* MAIN BOXX   */
+        .main-display {
+            background-image: url("box1.jpg");
+            height: 450px;
+            background-size: cover;
+        }
+
+        /*SHOP SECTION*/
+        .box {
+            border: 2px solid black;
+            height: 380px;
+            width: 23%;
+            background-color: white;
+            padding: 20px 0px 15px;
+            margin-top: 15px;
+        }
+
+        .shop-section {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-evenly;
+            background-color: #e2e7e6;
+
+        }
+
+        .section-2 {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-evenly;
+            background-color: #e2e7e6;
+        }
+
+        .shop-img1,
+        .shop-img2,
+        .shop-img3,
+        .shop-img4 {
+            height: 280px;
+            background-size: cover;
+            background-repeat: no-repeat;
+            margin-left: 10px;
+            margin-right: 10px;
+            margin-top: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .text-box1 {
+            color: #007185;
+            margin-left: 10px;
+            margin-bottom: 10px;
+        }
+
+        /*   FOOTER    */
+        footer {
+            margin-top: 15px;
+        }
+
+        .foot-1 {
+            background-color: #374758;
+            color: white;
+            height: 50px;
+            display: flex;
+            justify-content: center;
+            text-align: center;
+            font-size: 0.75rem;
+        }
+
+        .foot-2 {
+            background-color: #222f3d;
+            color: white;
+            height: 500px;
+            justify-content: space-evenly;
+            display: flex;
+        }
+
+        ul {
+            margin-top: 25px;
+        }
+
+        ul a {
+            display: block;
+            font-size: 0.85rem;
+            margin-top: 10px;
+            color: #dddddd;
+        }
+
+        .foot-3 {
+            background-color: #222f3d;
+            color: white;
+            border: 0.1px solid white;
+            height: 80px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .logo-footer {
+            height: 50px;
+            width: 100px;
+            background-image: url("amazonLogo.jpg");
+            background-size: cover;
+
+        }
+
+        .foot-4 {
+            height: 100px;
+            background-color: #0f1111;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            align-items: center;
+            justify-content: center;
+            padding: 25px;
+            font-size: 0.85rem;
+            text-align: center;
+        }
+
+        .end-options {
+            padding-top: 10px;
+        }
+
+        .copyright {
+            padding-top: 5px;
+        }
+        .head1{
+            background-color:rgb(169, 169, 230) ;
+            margin-left: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="navbar">
+            <div class="nav-logo border">
+                <div class="logo"></div>
+            </div>
+
+            <div class="nav-add border">
+                <p class="add-first">Deliver to</p>
+                <div class="add-icon">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <p class="add-second"><b>PAKISTAN</b></p>
+                </div>
+            </div>
+
+            <div class="nav-search border">
+                <select class="search-bar">
+                    <option>All</option>
+                </select>
+                <input placeholder="Search Amazon" class="search-input">
+                <div class="search-icon">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+            </div>
+
+            <div class="language border ">
+                <div class="add-country">
+                    <i class="fa-solid fa-globe"></i>
+                    <p><b>EN</b></p>
+                </div>
+            </div>
+
+            <div class="nav-account border ">
+                <p class="sign-in"><span>Hello, Sign in </span></p>
+                <p class="account"><b>Account & Lists</b></p>
+            </div>
+
+            <div class="nav-orders border ">
+                <p class="return"><span>Returns</span></p>
+                <p class="orders"><b>& Orders</b></p>
+            </div>
+
+            <div class="nav-cart border">
+                <i class="fa-solid fa-cart-shopping"></i>
+                Cart
+            </div>
+        </div>
+
+        <div class="panel">
+            <div class="panel-all border">
+                <i class="fa-solid fa-bars"></i>
+                <b>All</b>
+            </div>
+            <div class="panel-options ">
+                <p>Today's deal</p>
+                <p>Prime Video</p>
+                <p>Registry</p>
+                <p>Gift Cards</p>
+                <p>CustomerService</p>
+                <p>Sell</p>
+            </div>
+
+        </div>
+
+    </header>
+    <div class="main-display">
+
+    </div>
+
+    <div class="shop-section">
+        <div class="box1 box">
+            <h2 class="head1"> Get your game on </h2>
+            <div class="shop-img1" style='background-image: url("box2.jpg");'></div>
+            <p class="text-box1"> See more</p>
+        </div>
+        <div class="box2 box">
+            <h2> Shop for your home essentials</h2>
+            <div class="shop-img2" style='background-image: url("box2.jpg");'></div>
+            <p class="text-box1"> See more </p>
+        </div>
+        <div class="box3 box">
+            <h2> Fashion trends you like </h2>
+            <div class="shop-img3" style='background-image: url("box3.jpg");'></div>
+            <p class="text-box1"> See more</p>
+        </div>
+        <div class="box4 box">
+            <h2> Save big on school essentials </h2>
+            <div class="shop-img4" style='background-image: url("box10.jpg");'></div>
+            <p class="text-box1"> See more</p>
+        </div>
+    </div>
+    <div class="section-2">
+        <div class="box1 box">
+            <h2> Get your game on </h2>
+            <div class="shop-img1" style='background-image: url("box2.jpg");'></div>
+            <p class="text-box1"> See more</p>
+        </div>
+        <div class="box2 box">
+            <h2> Shop for your home essentials</h2>
+            <div class="shop-img2" style='background-image: url("box5.jpg");'></div>
+            <p class="text-box1"> See more </p>
+        </div>
+        <div class="box3 box">
+            <h2> Fashion trends you like </h2>
+            <div class="shop-img3" style='background-image: url("box6.jpg");'></div>
+            <p class="text-box1"> See more</p>
+        </div>
+        <div class="box4 box">
+            <h2> Save big on school essentials </h2>
+            <div class="shop-img4" style='background-image: url("box10.jpg");'></div>
+            <p class="text-box1"> See more</p>
+        </div>
+    </div>
+
+
+    <footer>
+        <div class="foot-1">BACK TO TOP</div>
+        <div class="foot-2">
+            <ul>
+                <p><b>Get to know us!</b></p>
+                <a>Carrers</a>
+                <a>Blogs</a>
+                <a>About Amazon</a>
+                <a>Investor Relation</a>
+                <a>Amazon Device</a>
+                <a>Amazon Science</a>
+            </ul>
+            <ul>
+                <p><b>Make Money with Us</b></p>
+                <a>Sell products on Amazon</a>
+                <a>Sell products on Amazon</a>
+                <a>Sell apps on Amazon</a>
+                <a>Become an Affiliate</a>
+                <a>Advertise Your Products</a>
+                <a>Self-Publish with Us</a>
+            </ul>
+            <ul>
+                <p><b>Amazon Payment Products</b></p>
+                <a>Amazon Business Card</a>
+                <a>Shop with Points</a>
+                <a>Reload Your Balancee</a>
+                <a>Amazon Currency Converter</a>
+            </ul>
+            <ul>
+                <p><b>Let Us Help You</b></p>
+                <a>Amazon and COVID-19</a>
+                <a>Your Accounts</a>
+                <a>Your Orders</a>
+                <a>Shipping Rates & Policies</a>
+                <a>Returns & Replacements</a>
+                <a>Help</a>
+            </ul>
+        </div>
+        <div class="foot-3">
+            <div class="logo-footer"></div>
+        </div>
+        <div class="foot-4">
+            <div class="end-options">
+                <a>Terms and Conditions</a>
+                <a>Privacy Notice</a>
+                <a> Your ads </a>
+                <a>Privacy choice </a>
+            </div>
+            <div class="copyright">
+                <p>© 1996-2025, Amazon.com, Inc. or its affiliates</p>
+            </div>
+        </div>
+    </footer>
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</body>
+
+</html>
